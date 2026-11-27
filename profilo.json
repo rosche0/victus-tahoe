@@ -1,0 +1,39 @@
+{
+  "modello": "HP Victus 15-fa1xxx",
+  "sku": "A18TTEA#ABZ",
+  "cpu": "Intel Core i5-12450H",
+  "versioneMacOS": "26.7.3",
+  "gpuNvidia": {
+    "nome": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vendor": "10DE",
+    "device": "28A1",
+    "subsystemVendor": "103C",
+    "subsystemDevice": "8C2D"
+  },
+  "gpuIntel": {
+    "nome": "Intel UHD Graphics",
+    "vendor": "8086",
+    "device": "46A3",
+    "subsystemVendor": "103C",
+    "subsystemDevice": "8C2D"
+  },
+  "pannello": {
+    "modello": "BOE094D",
+    "gpu": "gpuIntel"
+  },
+  "wifi": {
+    "nome": "MediaTek MT7921 Wi-Fi 6",
+    "vendor": "14C3",
+    "device": "7961"
+  },
+  "bluetooth": {
+    "nome": "MediaTek MT7921 Bluetooth",
+    "vendor": "13D3",
+    "device": "3567"
+  },
+  "ethernet": {
+    "nome": "Realtek Gaming GbE",
+    "vendor": "10EC",
+    "device": "8168"
+  }
+}
