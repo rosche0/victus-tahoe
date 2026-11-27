@@ -2,7 +2,7 @@
 
 [Versione italiana](docs/italiano.md)
 
-Hardware validation and driver bring-up for an Intel HP Victus 15 running macOS Tahoe. The current tools record the Windows reference behavior and probe the same components from macOS. The first physical milestone is a repeatable Tahoe boot from an external disk.
+Hardware validation and driver bring-up for an Intel HP Victus 15 running macOS Tahoe. The current tools record the Windows reference behavior and probe the same components from macOS. The first physical milestone is to boot Apple Recovery via USB and start Tahoe on a dedicated partition. [Boot procedure in Italian](docs/avvio.md)
 
 ## Reference machine
 
