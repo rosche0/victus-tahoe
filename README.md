@@ -2,7 +2,7 @@
 
 [Versione italiana](docs/italiano.md)
 
-Hardware validation and driver bring-up for an Intel HP Victus 15 running macOS Tahoe. The current tools record the Windows reference behavior and probe the same components from macOS. The first physical milestone is to boot Apple Recovery via USB and start Tahoe on a dedicated partition. [Boot procedure in Italian](docs/avvio.md)
+Hardware validation and driver bring-up for an Intel HP Victus 15 running macOS Tahoe. The installed Tahoe 26.7.3 system has reached language selection on the laptop with all eight cores enabled. The project records Windows reference behavior, provides a model-specific OpenCore profile, and probes the same components from macOS. [Boot procedure in Italian](docs/avvio.md) · [Trackpad and Intel graphics trial](docs/input-grafica.md)
 
 ## Reference machine
 
@@ -17,7 +17,7 @@ Hardware validation and driver bring-up for an Intel HP Victus 15 running macOS 
 
 The target release is **Tahoe 26.7.3** on x86-64. Tahoe is the last major macOS release for Intel. [Apple security releases](https://support.apple.com/en-us/100100) · [Apple’s Intel support timeline](https://developer.apple.com/videos/play/wwdc2026/102/)
 
-Metal acceleration, VideoToolbox, Wi-Fi, Bluetooth and suspend/resume on this laptop are pending physical validation on Tahoe. The graphics driver and the path from the RTX renderer to the Intel panel are development milestones.
+The ELAN0788 trackpad and Intel UHD 46A3 graphics have a trial profile for Tahoe. Metal, VideoToolbox, Wi-Fi, Bluetooth, and suspend/resume on this laptop are pending physical validation. RTX acceleration and the path from the RTX renderer to the Intel panel are development milestones.
 
 ## Run the checks
 
