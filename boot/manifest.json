@@ -124,7 +124,7 @@
     "EFI/OC/OpenCore.efi": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
     "com.apple.recovery.boot/BaseSystem.chunklist": "06f7c498f856341f467ba1faedf2717fb2c172ae0aff4658a1467cbf46b711f9",
     "com.apple.recovery.boot/BaseSystem.dmg": "edddd0d5869caaa12e29e6996a04f11590280580976a119dbd42c24fa62fe18e",
-    "boot/ACPI/SSDT-PLUG-VICTUS.dsl": "a45039452454947b8df88e48fb0358db5be92e022d2a9e9d7e03b29dbe2baac5",
+    "boot/ACPI/SSDT-PLUG-VICTUS.dsl": "4840987a4480a5923838ff1abb0292346bc29478d387050e566d368f0b8fb15f",
     "boot/ACPI/SSDT-RTX-OFF-VICTUS.dsl": "3885947f5b60f736e679f07462dcb4d896beaf8e48c7935111fef96c8ffcf467",
     "boot/config-victus-8c2d-F20.plist": "d21f1bc28d6a8ef66bb1485510f205598e6e5018d7a6fbf72c9e2f1890b6d8ff",
     "boot/UTBMap-Info.plist": "4811863e0bdfe7a1bc405b77891efefb8b596dc4a3a335d5ddbce6a66ae278be"
