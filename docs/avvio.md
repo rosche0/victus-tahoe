@@ -2,9 +2,11 @@
 
 ## Avviare la copia già presente sul Samsung
 
-Il volume `MACOS-TAHOE` contiene Tahoe 26.7.3 (25G342). La SanDisk `TAHOEUSB` usa il profilo Victus a otto core con le correzioni ACPI di GPIO e dei tre scope PXSX. Il 29 novembre una copia del volume, avviata in VM, ha completato la migrazione e raggiunto la scelta del Paese dopo un riavvio automatico. Il prossimo avvio sul Victus deve confermare l'arrivo alla configurazione iniziale sul pannello interno. [Profilo e risultati](../boot/README.md)
+Il volume `MACOS-TAHOE` contiene Tahoe 26.7.3 (25G342). Dopo l'avvio del 29 novembre registrato in `opencore-2026-11-29-120511.txt`, il checkpoint APFS è passato da 725 a 746. Il Preboot ha rimosso la configurazione temporanea di migrazione e il volume Data contiene `install.log`. La configurazione iniziale sul Victus è ancora da completare. [Profilo e risultati](../boot/README.md)
 
-1. Lascia inserita la SanDisk. Accendi il Victus, premi **Esc**, poi **F9**, e seleziona la voce **UEFI** della SanDisk. Nel menu OpenCore scegli **MACOS-TAHOE**. [Menu di avvio HP](https://support.hp.com/in-en/document/ish_6930187-6931079-16)
+Il portatile di prova è configurato con **USB Flash Drive/USB Hard Disk** davanti a **OS Boot Manager** nel BIOS. OpenCore è al primo posto nell'ordine firmware e il menu OpenCore ha **MACOS-TAHOE** come scelta predefinita. [Ordine di avvio HP](https://support.hp.com/it-it/document/ish_3936052-3910512-16)
+
+1. Riavvia con la SanDisk inserita. Lascia che OpenCore avvii **MACOS-TAHOE** e lascia collegata la chiavetta durante i riavvii di macOS. Se il portatile torna a Windows, usa **Esc → F9 → UEFI SanDisk** e seleziona **MACOS-TAHOE**. [Menu di avvio HP](https://support.hp.com/in-en/document/ish_6930187-6931079-16)
 2. Se le scritte si fermano, attendi 10 minuti. Se compare un messaggio `panic(`, fotografa le prime righe del messaggio. Se lo schermo resta fisso, fotografa le ultime righe visibili e annota l'ora per ritrovare il log del tentativo sulla chiavetta.
 3. Al desktop, apri `PASSAGGIO-VICTUS-CHATGPT.txt` sul volume `TAHOEUSB`. Registra la versione e i core riconosciuti con `sw_vers` e `sysctl hw.physicalcpu hw.logicalcpu hw.activecpu`.
 
