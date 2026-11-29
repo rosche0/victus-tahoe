@@ -35,6 +35,7 @@ jobs:
         run: |
           bash -n macOS/Compila.sh
           bash -n macOS/Esegui.sh
+          bash -n macOS/Prova-Metal.command
           cd fixtures/video
           shasum -a 256 -c SHA256SUMS
       - name: Build and check the Intel probe

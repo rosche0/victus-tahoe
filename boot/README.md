@@ -1,11 +1,15 @@
 # Profilo di riferimento del Victus 8C2D F.20
 
 Il [modello OpenCore](config-victus-8c2d-F20.plist) corrisponde al profilo
-di prova con otto core e touchpad I²C disabilitato. Richiede OpenCore
-1.0.8 DEBUG. Per costruire una EFI utilizzabile, inserisci nella copia
+a otto core che è arrivato alla scelta della lingua sul Victus. Richiede
+OpenCore 1.0.8 DEBUG. Per usare questa EFI, inserisci nella copia
 locale i valori SMBIOS, UUID e ROM riservati alla macchina. Conserva
 questi valori fuori dal repository. Verifica la copia con `ocvalidate`
 della stessa versione di OpenCore. [Documentazione OpenCore](https://github.com/acidanthera/OpenCorePkg/tree/1.0.8/Docs)
+
+Il profilo abilita `AppleXcpmExtraMsrs` dopo un Machine Check osservato
+sul Victus e lascia il menu in attesa con `Timeout=0`. Usa questa copia
+prima di applicare le impostazioni per input e grafica. [Prova di trackpad e Intel Metal](../docs/input-grafica.md)
 
 Il [manifest](manifest.json) registra i file e le versioni della EFI
 provata, dell'immagine Recovery firmata da Apple e di questo modello.
@@ -31,9 +35,10 @@ rilievo delle tabelle prima di portare le patch su un altro BIOS.
 
 | Ambiente | Esito |
 | --- | --- |
-| OpenCore sul Victus | Ha riconosciuto 8 core e 8 thread. Il tentativo delle 11:38 è arrivato a launchd e ai servizi Installer Progress e WindowServer. La prima configurazione fisica resta da verificare. |
+| Tahoe 26.7.3 sul Victus | OpenCore ha rilevato 8 core e 8 thread e ha applicato `XcpmExtraMsrs`. Il sistema installato ha mostrato la scelta della lingua. Restano da confermare il desktop e gli avvii successivi. |
 | Recovery Apple 26.6.2 (25G83) | Firma RSA Apple e 92 blocchi verificati. La Recovery ha raggiunto l'interfaccia grafica nella VM locale con 8 vCPU. |
 | Copia APFS del Samsung, Tahoe 26.7.3 (25G342) | SHA-256 della partizione verificato. Nella VM con 8 vCPU, la fase di migrazione ha richiesto il riavvio automatico entro un minuto. Il secondo avvio ha raggiunto la schermata di scelta del Paese. Le scritture della VM erano su un'immagine separata. |
+| Profilo di prova con input e grafica | OpenCore ha iniettato le estensioni VoodooI2C, WhateverXe e AMFIAnchor sulla copia in QEMU. La copia ha raggiunto la scelta del Paese. Trackpad e Metal richiedono la prova sul Victus. |
 
 La prova virtuale ha usato un firmware, un controller grafico e una
 topologia virtuali. Lo stato del pannello interno, della tastiera e

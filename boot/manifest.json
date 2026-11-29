@@ -126,7 +126,7 @@
     "com.apple.recovery.boot/BaseSystem.dmg": "edddd0d5869caaa12e29e6996a04f11590280580976a119dbd42c24fa62fe18e",
     "boot/ACPI/SSDT-PLUG-VICTUS.dsl": "4840987a4480a5923838ff1abb0292346bc29478d387050e566d368f0b8fb15f",
     "boot/ACPI/SSDT-RTX-OFF-VICTUS.dsl": "3885947f5b60f736e679f07462dcb4d896beaf8e48c7935111fef96c8ffcf467",
-    "boot/config-victus-8c2d-F20.plist": "d21f1bc28d6a8ef66bb1485510f205598e6e5018d7a6fbf72c9e2f1890b6d8ff",
+    "boot/config-victus-8c2d-F20.plist": "805913e7ea88b2d039400e9ee51733600ef14219a458e66381c1441a2a1c8dd2",
     "boot/UTBMap-Info.plist": "4811863e0bdfe7a1bc405b77891efefb8b596dc4a3a335d5ddbce6a66ae278be"
   }
 }
